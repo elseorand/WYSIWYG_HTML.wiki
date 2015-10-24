@@ -4,6 +4,6 @@
 ** Right click on screen. And a context menu appears.
 ** Please click "Append". And an animation starts.
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000002.png]]
-** You can click and select.
+** You can click and select this div .
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000003.png]]
-** This div is available to resize, drag, and so on.
+** This div is able to resize, drag, and so on.
