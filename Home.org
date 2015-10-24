@@ -1,2 +1,3 @@
 Welcome to the WYSIWYG_HTML wiki!
+[[https://raw.githubusercontent.com/elseorand/WYSIWYG_HTML/wiki/WYSIWG_000_000.png][
 
