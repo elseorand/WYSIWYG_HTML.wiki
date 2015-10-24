@@ -1,8 +1,8 @@
 * 1st step Appending div tag on screen
 ** Input div to tag input
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000001.png]]
-** Right click on screen. And a context menu appears.\\
-	 Please click "Append". And an animation starts.
+** Right click on screen. And a context menu appears.
+** Please click "Append". And an animation starts.
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000002.png]]
 ** You can click and select.
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000003.png]]
