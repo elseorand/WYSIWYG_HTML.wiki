@@ -1,5 +1,5 @@
 * 1st step Appending div tag on screen
-** Input div to tag input
+** Input "div" to the textbox under "Tag emmet style".
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000001.png]]
 ** Right click on screen. And a context menu appears.
 ** Please click "Append". And an animation starts.
