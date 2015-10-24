@@ -1,2 +1,2 @@
 Welcome to the WYSIWYG_HTML wiki!
-[[https://github.com/elseorand/WYSIWYG_HTML/wiki/Home/HtmlDeveloping.htm][StandAlone Client Version]]
+[[https://github.com/elseorand/WYSIWYG_HTML/wiki/HtmlDeveloping.htm][Stand Alone Client Version]]
