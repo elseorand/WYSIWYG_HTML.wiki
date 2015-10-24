@@ -1,3 +1,8 @@
-Welcome to the WYSIWYG_HTML wiki! \\
+* 1st step Appending div tag on screen
+** Input div to tag input
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000001.png]]
-
+** Right click on screen. And an animation starts.
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000002.png]]
+** You can click and select.
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000003.png]]
+** This div is available to resize, drag, and so on.
