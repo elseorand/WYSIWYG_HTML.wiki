@@ -1,9 +1,24 @@
 * 1st step Appending div tag on screen
-** Input div to tag input
+** Input "div" to the textbox under "Tag emmet style".
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000001.png]]
-** Right click on screen. And a context menu appears.\\
-	 Please click "Append". And an animation starts.
+** Right click on screen. And a context menu appears.
+** Please click "Append". And an animation starts.
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000002.png]]
-** You can click and select.
+** You can click and select this div.
 [[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000003.png]]
-** This div is available to resize, drag, and so on.
+** This div is able to resize, drag, and so on.
+
+* 2nd step : Save and Load your works to your browser's localStorage.
+** Push ESC , and a header menu appears.
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000004.png]]
+** Click save or load.
+
+* 3rd step : Publish HTML data to a textarea.
+	This app is nothing but a javascript app.\\
+	Publishing a file is not available.\\
+** ** Push ESC , and a header menu appears.
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000004.png]]
+** Click html, and a textarea appears, which has your html data.\\
+	 Copy and paste to a new html file, and save, upload.
+
+
