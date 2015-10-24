@@ -17,7 +17,7 @@
 	This app is nothing but a javascript app.\\
 	Publishing a file is not available.\\
 ** ** Push ESC , and a header menu appears.
-[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000004.png]]
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG000005.png]]
 ** Click html, and a textarea appears, which has your html data.\\
 	 Copy and paste to a new html file, and save, upload.
 
