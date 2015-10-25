@@ -18,7 +18,7 @@
 ** modify this header size
 	 1. On selecting this header, set X(w) parent's width and Y(h) as you like.
 ** add footer like header
-	 abbrv
+	 omit
 ** add Title to this header.
 	 1. Select this header.
 	 2. Input 'h3' tag, and append.
