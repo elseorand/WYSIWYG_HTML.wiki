@@ -1,11 +1,12 @@
 * Create README sample
-[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG_BASIC_SAMPLE.png]]]]
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG_BASIC_SAMPLE.png]]
 
 ** add div as screen root.
-	 1. click and select div
-	 2. modify size by setting BOX Model X(width), Y(height)
+	 1. Input 'div' tag.
+	 2. Click and select div
+	 3. Modify size by setting BOX Model X(width), Y(height)
 			In this example, X is set to 1600px, Y is set to 900px.
-	 3. modify background-color by setting a color in Grad palette with Background option.
+	 4. Modify background-color by setting a color in Grad palette with Background option.
 ** add screen header
 	 1. Input 'header' tag.
 	 2. On selecting this root div, rightclick on screen, and click contextmenu 'Append'.
