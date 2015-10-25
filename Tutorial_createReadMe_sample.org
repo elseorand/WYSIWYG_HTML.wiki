@@ -1,0 +1,34 @@
+* Create README sample
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG_BASIC_SAMPLE.png]]
+
+** create div as screen root.
+** click and select div
+** modify size by setting BOX Model X(width), Y(height)
+	 In this example, X is set to 1600px, Y is set to 900px.
+** modify background-color by setting a color in Grad palette with Background option.
+** add screen header
+	 1. Input 'header' tag.
+	 2. On selecting this root div, rightclick on screen, and click contextmenu 'Append'.
+** modify this header position
+ 	 1. Click contextmenu CxlSel, or click screen, and free selecting.
+	 2. Click header, and select header.
+	 3. Set BOX Model Pos Base top and left and both 0px.
+	 4. This header's align becomes top, left.
+** modify this header size
+	 1. On selecting this header, set X(w) parent's width and Y(h) as you like.
+** add footer like header
+	 abbrv
+** add Title to this header.
+	 1. Select this header.
+	 2. Input 'h3' tag, and append.
+	 3. Modify h3 position, size.
+*** writting a title
+		1. On selecting h3, click contextmenu Edit.
+		2. This h3 get a editable textarea.
+		3. Write title as you like.
+		4. For completing, click contextmenu Edit.
+		5. The textarea will be removed and the title will be written.
+		6. If you'd like to change font color, You'd set Color font and click a color on Mono or Grad palette.
+
+	 
+	 
