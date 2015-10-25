@@ -12,6 +12,6 @@
 	2. Define direction (by 15deg)
 	3. Click add btn.
 
-[[WYSIWG_BASIC_COLOR.png]]
+[[https://raw.githubusercontent.com/wiki/elseorand/WYSIWYG_HTML/images/WYSIWG_BASIC_COLOR.png]]
 	 
 
