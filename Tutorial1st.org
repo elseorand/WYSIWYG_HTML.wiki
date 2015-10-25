@@ -1,15 +1,17 @@
-* Create Mono color	
-** Definition Color
+* Create Mono color
+	1. Definition Color
 	 + RGB and alpha
 	 + Hex expression
-** Drag and Drop to Mono Color Palette
-	 - dupe colors cannot be registered.
-	 - automatic saving to localStorage
+	2. Drag and Drop to Mono Color Palette
+	 + dupe colors cannot be registered.
+	 + automatic saving to localStorage
 
 * Create grad Color
 	Now this app supports linear-gradient.
 	1. Drag and Drop mono colors on the grad color space.
 	2. Define direction (by 15deg)
 	3. Click add btn.
+
+[[WYSIWG_BASIC_COLOR.png]]
 	 
 
